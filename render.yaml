@@ -1,0 +1,19 @@
+# Demonstração gratuita: o banco é temporário e pode ser recriado pelo Render.
+services:
+  - type: web
+    name: condomanager
+    runtime: docker
+    plan: free
+    branch: master
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEMO_MODE
+        value: "true"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE
+        value: /app/data/condo.db

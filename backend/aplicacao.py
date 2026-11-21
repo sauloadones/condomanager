@@ -13,7 +13,7 @@ from relogio import agora_brasilia
 from functools import wraps
 from pathlib import Path
 
-from flask import Flask, abort, g, jsonify, request, send_file, session
+from flask import Flask, abort, g, jsonify, request, send_file, send_from_directory, session
 from PIL import Image, UnidentifiedImageError
 from werkzeug.exceptions import HTTPException
 from werkzeug.security import check_password_hash, generate_password_hash
@@ -25,6 +25,8 @@ def criar_aplicacao(configuracao_teste=None):
         SECRET_KEY=os.environ.get('SECRET_KEY') or secrets.token_hex(32),
         DATABASE=os.environ.get('DATABASE', str(Path(__file__).parent / 'data' / 'condo.db')),
         DEMO_MODE=os.environ.get('DEMO_MODE', 'false').lower() == 'true',
+        PASTA_FRONTEND=os.environ.get('PASTA_FRONTEND'),
+        ORIGEM_PUBLICA=os.environ.get('RENDER_EXTERNAL_URL', '').rstrip('/'),
         SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE='Lax',
         SESSION_COOKIE_SECURE=os.environ.get('COOKIE_SECURE', 'false').lower() == 'true',
         PERMANENT_SESSION_LIFETIME=timedelta(hours=8), MAX_CONTENT_LENGTH=32 * 1024 * 1024,
@@ -101,7 +103,8 @@ def criar_aplicacao(configuracao_teste=None):
         if request.method in ('POST', 'PUT', 'PATCH', 'DELETE') and request.headers.get('X-Condo-Request') != '1':
             abort(403, 'Requisição não autorizada.')
         origem = request.headers.get('Origin')
-        if origem and origem != request.host_url.rstrip('/'):
+        origem_esperada = aplicacao.config['ORIGEM_PUBLICA'] or request.host_url.rstrip('/')
+        if origem and origem != origem_esperada:
             abort(403, 'Origem não autorizada.')
 
     @aplicacao.after_request
@@ -500,6 +503,16 @@ def criar_aplicacao(configuracao_teste=None):
     from servicos import registrar_servicos
     registrar_servicos(aplicacao, banco, consultar, autorizado, corpo, obrigatorio)
 
+    # Na cloud, o mesmo serviço entrega o frontend compilado e a API.
+    if aplicacao.config['PASTA_FRONTEND']:
+        @aplicacao.get('/')
+        def pagina_inicial():
+            return send_from_directory(aplicacao.config['PASTA_FRONTEND'], 'index.html')
+
+        @aplicacao.get('/<path:caminho>')
+        def arquivo_frontend(caminho):
+            return send_from_directory(aplicacao.config['PASTA_FRONTEND'], caminho)
+
     with aplicacao.app_context():
         Path(aplicacao.config['DATABASE']).parent.mkdir(parents=True, exist_ok=True)
         banco().executescript((Path(__file__).parent / 'estrutura.sql').read_text(encoding='utf-8'))
@@ -513,4 +526,4 @@ def criar_aplicacao(configuracao_teste=None):
 
 if __name__ == '__main__':
     from waitress import serve
-    serve(criar_aplicacao(), host='0.0.0.0', port=5000)
+    serve(criar_aplicacao(), host='0.0.0.0', port=int(os.environ.get('PORT', '5000')))

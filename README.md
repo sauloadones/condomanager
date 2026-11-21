@@ -138,7 +138,20 @@ Os números do protótipo eram exemplos visuais. A aplicação usa contagens rea
 
 Os arquivos originais estão em `frontend/public/assets`. `design/contexts.json` guarda as referências recebidas; URLs temporárias do Figma não são usadas em execução. `scripts/baixar-recursos.mjs` só serve para recuperar os arquivos enquanto essas URLs forem válidas. Não é necessário executá-lo para iniciar o projeto.
 
-## Verificações
+## Teste gratuito no Render
+
+O arquivo `render.yaml` configura um único serviço Docker gratuito. O `Dockerfile` da raiz compila o frontend e o entrega pelo mesmo servidor Python da API. O Docker Compose continua disponível para execução local.
+
+1. Entre no Render e conecte o GitHub, permitindo acesso ao repositório privado `sauloadones/condomanager`.
+2. Escolha **New → Blueprint**, selecione o repositório e a branch `master`.
+3. Confira o plano **Free**, sem banco gerenciado ou disco pago, e aplique o Blueprint.
+4. Aguarde o deploy e abra o endereço HTTPS exibido pelo Render.
+
+O Blueprint gera a `SECRET_KEY`, ativa cookies seguros e inicializa dados fictícios. Use as contas de demonstração descritas acima. O endereço público fornecido pelo Render é usado para conferir a origem das requisições.
+
+Esta configuração é somente para teste: o SQLite e as fotos são temporários e podem ser apagados em reinicializações e novos deploys. O serviço gratuito pode suspender por inatividade e demorar a responder no primeiro acesso. Não cadastre dados reais. Consulte os limites em https://render.com/docs/free.
+
+## Verificações locais
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s backend -v
