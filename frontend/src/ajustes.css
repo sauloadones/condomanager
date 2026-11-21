@@ -1,0 +1,51 @@
+/* Recorte do logo conforme o frame 24:1508 do Figma. O arquivo original é preservado. */
+.login-logo {
+  position: relative;
+  display: block;
+  width: 112px;
+  height: 112px;
+  overflow: hidden;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+.login-logo img {
+  position: absolute;
+  left: -70%;
+  top: -29.82%;
+  width: 240%;
+  height: 240%;
+  max-width: none;
+}
+@media (min-width: 761px) {
+  .login-copy {
+    margin-left: 32px;
+    margin-right: -28px;
+  }
+  .login-copy h1 {
+    font-size: clamp(28px, 3.05vw, 44px);
+  }
+}
+@media (max-width: 1250px) {
+  .login-logo {
+    width: 90px;
+    height: 90px;
+  }
+}
+@media (max-width: 760px) {
+  .login-logo {
+    width: 64px;
+    height: 64px;
+  }
+  .login-logo img {
+    width: 240%;
+    height: 240%;
+  }
+}
+@media (max-width: 760px) {
+  .sidebar {
+    visibility: hidden;
+  }
+  .sidebar.open {
+    visibility: visible;
+  }
+}

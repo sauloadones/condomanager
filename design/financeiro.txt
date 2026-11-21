@@ -1,0 +1,616 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/24fdc0c8-70dd-41fd-af9a-beedd0055bd7";
+const img09GestaoFinanceira = `${assetPathPrefix}/9f246.svg`;
+const imgVector = `${assetPathPrefix}/4b35d.svg`;
+const imgVector1 = `${assetPathPrefix}/ca16a.svg`;
+const imgVector2 = `${assetPathPrefix}/be5dc.svg`;
+const imgVector3 = `${assetPathPrefix}/c623f.svg`;
+const imgGroup = `${assetPathPrefix}/b2c55.svg`;
+const imgGroup1 = `${assetPathPrefix}/f4b17.svg`;
+const imgGroup2 = `${assetPathPrefix}/11fe7.svg`;
+const imgGroup3 = `${assetPathPrefix}/b5e76.svg`;
+const imgGroup4 = `${assetPathPrefix}/92c23.svg`;
+const imgGroup5 = `${assetPathPrefix}/d4b8b.svg`;
+const imgVector4 = `${assetPathPrefix}/576e2.svg`;
+const imgVector5 = `${assetPathPrefix}/c364c.svg`;
+const imgGroup6 = `${assetPathPrefix}/ec3a7.svg`;
+const imgGroup7 = `${assetPathPrefix}/a6322.svg`;
+const imgGroup8 = `${assetPathPrefix}/9d9cd.svg`;
+const imgVector6 = `${assetPathPrefix}/8b68b.svg`;
+const imgVector7 = `${assetPathPrefix}/56d94.svg`;
+const imgVector8 = `${assetPathPrefix}/4b8ae.svg`;
+const imgGroup9 = `${assetPathPrefix}/8009f.svg`;
+const imgVector9 = `${assetPathPrefix}/7b52d.svg`;
+const imgGroup10 = `${assetPathPrefix}/90457.svg`;
+const imgVector10 = `${assetPathPrefix}/0a19e.svg`;
+const imgVector11 = `${assetPathPrefix}/c1781.svg`;
+const imgVector12 = `${assetPathPrefix}/a1dba.svg`;
+const imgGroup11 = `${assetPathPrefix}/f6c12.svg`;
+const imgVector13 = `${assetPathPrefix}/e47d8.svg`;
+const imgGroup12 = `${assetPathPrefix}/38b38.svg`;
+const imgVector14 = `${assetPathPrefix}/ee9c3.svg`;
+const imgGroup13 = `${assetPathPrefix}/b4260.svg`;
+const imgVector15 = `${assetPathPrefix}/3c980.svg`;
+const imgGroup14 = `${assetPathPrefix}/2a599.svg`;
+const imgVector16 = `${assetPathPrefix}/bb701.svg`;
+const imgVector17 = `${assetPathPrefix}/9b73a.svg`;
+const imgGroup15 = `${assetPathPrefix}/d7e24.svg`;
+const imgVector18 = `${assetPathPrefix}/b248f.svg`;
+const imgGroup16 = `${assetPathPrefix}/755d5.svg`;
+const imgVector19 = `${assetPathPrefix}/cb78b.svg`;
+const imgVector20 = `${assetPathPrefix}/8a4a5.svg`;
+const imgVector21 = `${assetPathPrefix}/5b272.svg`;
+const imgVector22 = `${assetPathPrefix}/b01c3.svg`;
+const imgVector23 = `${assetPathPrefix}/44a4f.svg`;
+const imgVector24 = `${assetPathPrefix}/356eb.svg`;
+const imgVector25 = `${assetPathPrefix}/f8b2d.svg`;
+const imgVector26 = `${assetPathPrefix}/c8c87.svg`;
+const imgVector27 = `${assetPathPrefix}/7576e.svg`;
+const imgVector28 = `${assetPathPrefix}/24f8b.svg`;
+const imgVector29 = `${assetPathPrefix}/e937f.svg`;
+const imgVector30 = `${assetPathPrefix}/26a20.svg`;
+const imgVector31 = `${assetPathPrefix}/fa77c.svg`;
+const imgVector32 = `${assetPathPrefix}/75c95.svg`;
+const imgVector33 = `${assetPathPrefix}/bfedf.svg`;
+const imgVector34 = `${assetPathPrefix}/e0098.svg`;
+const imgVector35 = `${assetPathPrefix}/6095f.svg`;
+const imgVector36 = `${assetPathPrefix}/fa542.svg`;
+const imgVector37 = `${assetPathPrefix}/698fa.svg`;
+const imgVector38 = `${assetPathPrefix}/b6ecb.svg`;
+const imgGroup17 = `${assetPathPrefix}/12faa.svg`;
+const imgGroup18 = `${assetPathPrefix}/0ffeb.svg`;
+const imgVector39 = `${assetPathPrefix}/9f2c1.svg`;
+
+export default function Component09GestaoFinanceira() {
+  return (
+    <div className="relative size-full" data-node-id="14:394" data-name="09_Gestao_Financeira">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img09GestaoFinanceira} />
+      <div className="absolute inset-[0_82.22%_0_0]" data-node-id="14:396" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+      </div>
+      <div className="absolute inset-[0_0_91.8%_17.78%]" data-node-id="14:397" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
+      </div>
+      <div className="absolute inset-[8.2%_0_91.8%_17.78%]" data-node-id="14:398" data-name="Vector">
+        <div className="absolute inset-[-0.5px_0]">
+          <img alt="" className="block max-w-none size-full" src={imgVector2} />
+        </div>
+      </div>
+      <div className="absolute inset-[2.73%_94.72%_92.58%_1.94%]" data-node-id="14:399" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector3} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[4.1%_95.38%_93.85%_2.6%] leading-[normal] not-italic text-[17px] text-center text-white whitespace-nowrap" data-node-id="14:400">
+        CM
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[3.03%_83.06%_94.63%_6.39%] leading-[normal] not-italic text-[20px] text-white whitespace-nowrap" data-node-id="14:401">
+        CondoManager
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[5.86%_85.21%_92.87%_6.39%] leading-[normal] not-italic text-[#b8c7d9] text-[11px] whitespace-nowrap" data-node-id="14:402">
+        Condomínio conectado
+      </p>
+      <div className="absolute inset-[11.13%_96.18%_87.04%_2.64%]" data-node-id="14:403" data-name="Group">
+        <div className="absolute inset-[-4.09%_-4.5%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[11.23%_89.86%_87.11%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:406">
+        <p className="leading-[normal]">Visão geral</p>
+      </a>
+      <div className="absolute inset-[17.05%_96%_81.38%_2.7%]" data-node-id="14:407" data-name="Group">
+        <div className="absolute inset-[-4.47%_-3.41%_-4.47%_-3.86%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup1} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[16.89%_90%_81.45%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:412">
+        <p className="leading-[normal]">Moradores</p>
+      </a>
+      <div className="absolute inset-[22.46%_96.06%_75.63%_2.64%]" data-node-id="14:413" data-name="Group">
+        <div className="absolute inset-[0_-3.86%_-3.7%_-3.86%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup2} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[22.56%_90.76%_75.78%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:418">
+        <p className="leading-[normal]">Reservas</p>
+      </a>
+      <div className="absolute inset-[28.37%_96%_70.05%_2.7%]" data-node-id="14:419" data-name="Group">
+        <div className="absolute inset-[-4.47%_-3.41%_-4.47%_-3.86%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup3} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[28.22%_90.42%_70.12%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:424">
+        <p className="leading-[normal]">Visitantes</p>
+      </a>
+      <div className="absolute inset-[33.87%_96.06%_64.38%_2.64%]" data-node-id="14:425" data-name="Group">
+        <div className="absolute inset-[-4.05%_-3.86%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup4} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[33.89%_89.44%_64.45%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:429">
+        <p className="leading-[normal]">Ocorrências</p>
+      </a>
+      <div className="absolute inset-[39.79%_96.08%_58.55%_2.64%]" data-node-id="14:430" data-name="Group">
+        <div className="absolute inset-[-4.25%_-3.91%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup5} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[39.55%_88.68%_58.79%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:434">
+        <p className="leading-[normal]">Comunicados</p>
+      </a>
+      <div className="absolute inset-[43.95%_83.61%_51.37%_1.39%]" data-node-id="14:435" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector4} />
+      </div>
+      <div className="absolute inset-[43.95%_98.33%_51.37%_1.39%]" data-node-id="14:436" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector5} />
+      </div>
+      <div className="absolute inset-[45.45%_95.94%_53.06%_2.64%]" data-node-id="14:437" data-name="Group">
+        <div className="absolute inset-[-4.72%_-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup6} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[45.21%_90%_53.13%_5%] leading-[normal] not-italic text-[14px] text-white whitespace-nowrap" data-node-id="14:441">
+        Financeiro
+      </p>
+      <div className="absolute inset-[50.78%_96%_47.14%_2.7%]" data-node-id="14:442" data-name="Group">
+        <div className="absolute inset-[-3.4%_-3.86%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup7} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[50.88%_89.03%_47.46%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:447">
+        <p className="leading-[normal]">Encomendas</p>
+      </a>
+      <div className="absolute inset-[56.45%_95.94%_41.56%_2.64%]" data-node-id="14:448" data-name="Group">
+        <div className="absolute inset-[-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup8} />
+        </div>
+      </div>
+      <a className="[word-break:break-word] absolute block cursor-pointer font-['Inter:Regular'] font-normal inset-[56.54%_88.26%_41.8%_5%] leading-[0] not-italic text-[#b8c7d9] text-[14px] whitespace-nowrap" data-node-id="14:452">
+        <p className="leading-[normal]">Configurações</p>
+      </a>
+      <div className="absolute inset-[89.26%_83.61%_2.73%_1.39%]" data-node-id="14:453" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector6} />
+      </div>
+      <div className="absolute inset-[90.23%_95%_5.86%_2.22%]" data-node-id="14:454" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector7} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[91.6%_95.76%_6.93%_2.99%] leading-[normal] not-italic text-[12px] text-center text-white whitespace-nowrap" data-node-id="14:455">
+        AG
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[90.63%_87.85%_7.91%_5.69%] leading-[normal] not-italic text-[12px] text-white whitespace-nowrap" data-node-id="14:456">
+        Síndico / gestor
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[92.68%_87.36%_6.05%_5.69%] leading-[normal] not-italic text-[#b8c7d9] text-[11px] whitespace-nowrap" data-node-id="14:457">
+        Condo Parque Azul
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[1.27%_64.65%_95.8%_20.28%] leading-[normal] not-italic text-[#0f172a] text-[25px] whitespace-nowrap" data-node-id="14:458">
+        Gestão financeira
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[4.98%_51.46%_93.46%_20.28%] leading-[normal] not-italic text-[#64748b] text-[13px] whitespace-nowrap" data-node-id="14:459">
+        Emita boletos, acompanhe pagamentos e controle a inadimplência
+      </p>
+      <div className="absolute inset-[2.34%_6.25%_93.75%_77.78%]" data-node-id="14:460" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector8} />
+      </div>
+      <div className="absolute inset-[3.39%_20%_95.31%_79.08%]" data-node-id="14:461" data-name="Group">
+        <div className="absolute inset-[-4.47%_-3.16%_-3.16%_-4.47%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup9} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[3.61%_8.75%_94.92%_80.97%] leading-[normal] not-italic text-[#64748b] text-[12px] whitespace-nowrap" data-node-id="14:464">
+        Buscar no CondoManager
+      </p>
+      <div className="absolute inset-[2.34%_2.5%_93.75%_94.72%]" data-node-id="14:465" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector9} />
+      </div>
+      <div className="absolute inset-[3.59%_3.5%_95.11%_95.69%]" data-node-id="14:466" data-name="Group">
+        <div className="absolute inset-[-4.15%_-4.72%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup10} />
+        </div>
+      </div>
+      <div className="absolute inset-[2.73%_2.78%_96.29%_96.53%]" data-node-id="14:469" data-name="Vector">
+        <div className="absolute inset-[-10%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector10} />
+        </div>
+      </div>
+      <div className="absolute inset-[11.33%_62.64%_76.56%_20.28%]" data-node-id="14:470" data-name="Vector">
+        <div className="absolute inset-[-0.4%_-0.2%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector11} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.09%_75.69%_83.01%_21.53%]" data-node-id="14:471" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector12} />
+      </div>
+      <div className="absolute inset-[14.34%_76.58%_84.39%_22.22%]" data-node-id="14:472" data-name="Group">
+        <div className="absolute inset-[-4.72%_-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup11} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[13.72%_67.71%_85.01%_25.28%] leading-[normal] not-italic text-[#64748b] text-[10.5px] whitespace-nowrap" data-node-id="14:476">
+        Arrecadado no mês
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[17.68%_70.97%_79.88%_21.53%] leading-[normal] not-italic text-[#0f172a] text-[21px] whitespace-nowrap" data-node-id="14:477">
+        R$ 82.450
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[20.61%_64.17%_78.32%_33.89%] leading-[normal] not-italic text-[#16a34a] text-[9px] text-right whitespace-nowrap" data-node-id="14:478">
+        +6,2%
+      </p>
+      <div className="absolute inset-[11.33%_43.33%_76.56%_39.58%]" data-node-id="14:479" data-name="Vector">
+        <div className="absolute inset-[-0.4%_-0.2%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector11} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.09%_56.39%_83.01%_40.83%]" data-node-id="14:480" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector13} />
+      </div>
+      <div className="absolute inset-[14.34%_57.27%_84.39%_41.53%]" data-node-id="14:481" data-name="Group">
+        <div className="absolute inset-[-4.72%_-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup12} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[13.72%_51.88%_85.01%_44.58%] leading-[normal] not-italic text-[#64748b] text-[10.5px] whitespace-nowrap" data-node-id="14:485">
+        A receber
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[17.68%_52.01%_79.88%_40.83%] leading-[normal] not-italic text-[#0f172a] text-[21px] whitespace-nowrap" data-node-id="14:486">
+        R$ 14.780
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[20.61%_44.86%_78.32%_51.94%] leading-[normal] not-italic text-[#2563eb] text-[9px] text-right whitespace-nowrap" data-node-id="14:487">
+        18 boletos
+      </p>
+      <div className="absolute inset-[11.33%_24.03%_76.56%_58.89%]" data-node-id="14:488" data-name="Vector">
+        <div className="absolute inset-[-0.4%_-0.2%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector11} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.09%_37.08%_83.01%_60.14%]" data-node-id="14:489" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector14} />
+      </div>
+      <div className="absolute inset-[14.34%_37.97%_84.39%_60.83%]" data-node-id="14:490" data-name="Group">
+        <div className="absolute inset-[-4.72%_-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup13} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[13.72%_31.04%_85.01%_63.89%] leading-[normal] not-italic text-[#64748b] text-[10.5px] whitespace-nowrap" data-node-id="14:494">
+        Inadimplência
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[17.68%_36.25%_79.88%_60.14%] leading-[normal] not-italic text-[#0f172a] text-[21px] whitespace-nowrap" data-node-id="14:495">
+        4,8%
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[20.61%_25.56%_78.32%_71.04%] leading-[normal] not-italic text-[#dc2626] text-[9px] text-right whitespace-nowrap" data-node-id="14:496">
+        6 unidades
+      </p>
+      <div className="absolute inset-[11.33%_4.72%_76.56%_78.19%]" data-node-id="14:497" data-name="Vector">
+        <div className="absolute inset-[-0.4%_-0.2%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector11} />
+        </div>
+      </div>
+      <div className="absolute inset-[13.09%_17.78%_83.01%_79.44%]" data-node-id="14:498" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector15} />
+      </div>
+      <div className="absolute inset-[14.34%_18.66%_84.39%_80.14%]" data-node-id="14:499" data-name="Group">
+        <div className="absolute inset-[-4.72%_-3.54%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup14} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[13.72%_12.15%_85.01%_83.19%] leading-[normal] not-italic text-[#64748b] text-[10.5px] whitespace-nowrap" data-node-id="14:503">
+        Vencem hoje
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[17.68%_19.58%_79.88%_79.44%] leading-[normal] not-italic text-[#0f172a] text-[21px] whitespace-nowrap" data-node-id="14:504">
+        5
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[20.61%_6.25%_78.32%_90.9%] leading-[normal] not-italic text-[#f59e0b] text-[9px] text-right whitespace-nowrap" data-node-id="14:505">
+        R$ 4.250
+      </p>
+      <div className="absolute inset-[25.78%_24.86%_12.7%_20.28%]" data-node-id="14:506" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector16} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[27.83%_65.63%_70.12%_21.94%] leading-[normal] not-italic text-[#0f172a] text-[17px] whitespace-nowrap" data-node-id="14:507">
+        Boletos condominiais
+      </p>
+      <div className="absolute inset-[27.54%_40.28%_68.75%_47.64%]" data-node-id="14:508" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector17} />
+      </div>
+      <div className="absolute inset-[28.58%_50.39%_70.27%_48.79%]" data-node-id="14:509" data-name="Group">
+        <div className="absolute inset-[-4.47%_-3.16%_-3.16%_-4.47%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup15} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[28.91%_44.17%_69.92%_50.69%] leading-[normal] not-italic text-[#64748b] text-[10px] whitespace-nowrap" data-node-id="14:512">
+        Buscar unidade
+      </p>
+      <div className="absolute inset-[27.15%_26.53%_68.55%_60.69%]" data-node-id="14:513" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector18} />
+      </div>
+      <div className="absolute inset-[28.52%_37.26%_70.36%_61.94%]" data-node-id="14:514" data-name="Group">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup16} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[28.71%_29.62%_69.82%_65.17%] leading-[normal] not-italic text-[12px] text-center text-white whitespace-nowrap" data-node-id="14:517">
+        Emitir boleto
+      </p>
+      <div className="absolute inset-[33.2%_26.53%_63.09%_21.94%]" data-node-id="14:518" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector19} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.67%_70.28%_64.26%_23.06%] leading-[normal] not-italic text-[9px] text-white whitespace-nowrap" data-node-id="14:519">
+        MORADOR / UNIDADE
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.67%_56.11%_64.26%_39.58%] leading-[normal] not-italic text-[9px] text-white whitespace-nowrap" data-node-id="14:520">
+        VENCIMENTO
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.67%_50.21%_64.26%_47.64%] leading-[normal] not-italic text-[9px] text-white whitespace-nowrap" data-node-id="14:521">
+        VALOR
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.67%_42.64%_64.26%_54.86%] leading-[normal] not-italic text-[9px] text-white whitespace-nowrap" data-node-id="14:522">
+        STATUS
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.67%_30.9%_64.26%_67.22%] leading-[normal] not-italic text-[9px] text-white whitespace-nowrap" data-node-id="14:523">
+        AÇÃO
+      </p>
+      <div className="absolute inset-[38.28%_26.53%_54.3%_21.94%]" data-node-id="14:524" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector20} />
+      </div>
+      <div className="absolute inset-[40.43%_75.28%_56.45%_22.5%]" data-node-id="14:525" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector21} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[41.6%_75.94%_57.32%_23.16%] leading-[normal] not-italic text-[#2563eb] text-[9px] text-center whitespace-nowrap" data-node-id="14:526">
+        GS
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[40.33%_68.75%_58.4%_25.56%] leading-[normal] not-italic text-[#0f172a] text-[11px] whitespace-nowrap" data-node-id="14:527">
+        Gabriel Silveira
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[42.38%_72.5%_56.54%_25.56%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:528">
+        B-304
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[41.41%_58.26%_57.42%_39.58%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:529">
+        10 out
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[41.41%_48.75%_57.42%_47.64%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:530">
+        R$ 850,00
+      </p>
+      <div className="absolute inset-[40.72%_37.64%_56.74%_54.86%]" data-node-id="14:531" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector22} />
+      </div>
+      <div className="absolute inset-[41.6%_43.89%_57.62%_55.56%]" data-node-id="14:532" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector23} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[41.5%_40.56%_57.42%_56.67%] leading-[normal] not-italic text-[#2563eb] text-[9px] whitespace-nowrap" data-node-id="14:533">
+        A vencer
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[41.41%_29.31%_57.42%_68.75%] leading-[normal] not-italic text-[#2563eb] text-[10px] text-right whitespace-nowrap" data-node-id="14:534">
+        2ª via
+      </p>
+      <div className="absolute inset-[46.88%_26.53%_45.7%_21.94%]" data-node-id="14:535" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector20} />
+      </div>
+      <div className="absolute inset-[49.02%_75.28%_47.85%_22.5%]" data-node-id="14:536" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector24} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[50.2%_75.83%_48.73%_23.06%] leading-[normal] not-italic text-[#16a34a] text-[9px] text-center whitespace-nowrap" data-node-id="14:537">
+        MC
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[48.93%_69.44%_49.8%_25.56%] leading-[normal] not-italic text-[#0f172a] text-[11px] whitespace-nowrap" data-node-id="14:538">
+        Marina Costa
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[50.98%_72.57%_47.95%_25.56%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:539">
+        A-502
+      </p>
+      <p className="[word-break:break-word] absolute bottom-[48.83%] font-['Inter:Bold'] font-bold leading-[normal] left-[39.58%] not-italic right-[58.26%] text-[#0f172a] text-[10px] top-1/2 whitespace-nowrap" data-node-id="14:540">
+        10 out
+      </p>
+      <p className="[word-break:break-word] absolute bottom-[48.83%] font-['Inter:Bold'] font-bold leading-[normal] left-[47.64%] not-italic right-[48.75%] text-[#0f172a] text-[10px] top-1/2 whitespace-nowrap" data-node-id="14:541">
+        R$ 850,00
+      </p>
+      <div className="absolute inset-[49.32%_37.64%_48.14%_54.86%]" data-node-id="14:542" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector25} />
+      </div>
+      <div className="absolute inset-[50.2%_43.89%_49.02%_55.56%]" data-node-id="14:543" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector26} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[50.1%_41.74%_48.83%_56.67%] leading-[normal] not-italic text-[#16a34a] text-[9px] whitespace-nowrap" data-node-id="14:544">
+        Pago
+      </p>
+      <p className="[word-break:break-word] absolute bottom-[48.83%] font-['Inter:Bold'] font-bold leading-[normal] left-[68.33%] not-italic right-[29.31%] text-[#2563eb] text-[10px] text-right top-1/2 whitespace-nowrap" data-node-id="14:545">
+        Recibo
+      </p>
+      <div className="absolute inset-[55.47%_26.53%_37.11%_21.94%]" data-node-id="14:546" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector27} />
+      </div>
+      <div className="absolute inset-[57.62%_75.28%_39.26%_22.5%]" data-node-id="14:547" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector28} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.79%_75.97%_40.14%_23.19%] leading-[normal] not-italic text-[#dc2626] text-[9px] text-center whitespace-nowrap" data-node-id="14:548">
+        RL
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[57.52%_70.14%_41.21%_25.56%] leading-[normal] not-italic text-[#0f172a] text-[11px] whitespace-nowrap" data-node-id="14:549">
+        Rafael Lima
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[59.57%_72.64%_39.36%_25.56%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:550">
+        C-107
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.59%_58.33%_40.23%_39.58%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:551">
+        10 set
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.59%_48.89%_40.23%_47.64%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:552">
+        R$ 915,40
+      </p>
+      <div className="absolute inset-[57.91%_37.64%_39.55%_54.86%]" data-node-id="14:553" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector29} />
+      </div>
+      <div className="absolute inset-[58.79%_43.89%_40.43%_55.56%]" data-node-id="14:554" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector30} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.69%_40.28%_40.23%_56.67%] leading-[normal] not-italic text-[#dc2626] text-[9px] whitespace-nowrap" data-node-id="14:555">
+        Em atraso
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.59%_29.31%_40.23%_68.33%] leading-[normal] not-italic text-[#dc2626] text-[10px] text-right whitespace-nowrap" data-node-id="14:556">
+        Cobrar
+      </p>
+      <div className="absolute inset-[64.06%_26.53%_28.52%_21.94%]" data-node-id="14:557" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector20} />
+      </div>
+      <div className="absolute inset-[66.21%_75.28%_30.66%_22.5%]" data-node-id="14:558" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector21} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[67.38%_75.97%_31.54%_23.19%] leading-[normal] not-italic text-[#2563eb] text-[9px] text-center whitespace-nowrap" data-node-id="14:559">
+        PS
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[66.11%_69.86%_32.62%_25.56%] leading-[normal] not-italic text-[#0f172a] text-[11px] whitespace-nowrap" data-node-id="14:560">
+        Paula Souza
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[68.16%_72.57%_30.76%_25.56%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:561">
+        A-204
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[67.19%_58.26%_31.64%_39.58%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:562">
+        10 out
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[67.19%_48.75%_31.64%_47.64%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:563">
+        R$ 850,00
+      </p>
+      <div className="absolute inset-[66.5%_37.64%_30.96%_54.86%]" data-node-id="14:564" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector22} />
+      </div>
+      <div className="absolute inset-[67.38%_43.89%_31.84%_55.56%]" data-node-id="14:565" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector23} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[67.29%_40.56%_31.64%_56.67%] leading-[normal] not-italic text-[#2563eb] text-[9px] whitespace-nowrap" data-node-id="14:566">
+        A vencer
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[67.19%_29.31%_31.64%_68.75%] leading-[normal] not-italic text-[#2563eb] text-[10px] text-right whitespace-nowrap" data-node-id="14:567">
+        2ª via
+      </p>
+      <div className="absolute inset-[72.66%_26.53%_19.92%_21.94%]" data-node-id="14:568" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector27} />
+      </div>
+      <div className="absolute inset-[74.8%_75.28%_22.07%_22.5%]" data-node-id="14:569" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector28} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[75.98%_75.83%_22.95%_23.06%] leading-[normal] not-italic text-[#dc2626] text-[9px] text-center whitespace-nowrap" data-node-id="14:570">
+        CM
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[74.71%_68.82%_24.02%_25.56%] leading-[normal] not-italic text-[#0f172a] text-[11px] whitespace-nowrap" data-node-id="14:571">
+        Carlos Mendes
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[76.76%_72.5%_22.17%_25.56%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:572">
+        C-402
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[75.78%_58.13%_23.05%_39.58%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:573">
+        10 ago
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[75.78%_48.82%_23.05%_47.64%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:574">
+        R$ 982,70
+      </p>
+      <div className="absolute inset-[75.1%_37.64%_22.36%_54.86%]" data-node-id="14:575" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector29} />
+      </div>
+      <div className="absolute inset-[75.98%_43.89%_23.24%_55.56%]" data-node-id="14:576" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector30} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[75.88%_40.28%_23.05%_56.67%] leading-[normal] not-italic text-[#dc2626] text-[9px] whitespace-nowrap" data-node-id="14:577">
+        Em atraso
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[75.78%_29.31%_23.05%_68.33%] leading-[normal] not-italic text-[#dc2626] text-[10px] text-right whitespace-nowrap" data-node-id="14:578">
+        Cobrar
+      </p>
+      <div className="absolute inset-[25.78%_2.22%_45.51%_76.81%]" data-node-id="14:579" data-name="Vector">
+        <div className="absolute inset-[-0.17%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector31} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[27.93%_7.29%_70.21%_78.47%] leading-[normal] not-italic text-[#0f172a] text-[16px] whitespace-nowrap" data-node-id="14:580">
+        Controle de inadimplência
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[30.66%_14.38%_68.16%_78.47%] leading-[normal] not-italic text-[#64748b] text-[10px] whitespace-nowrap" data-node-id="14:581">
+        6 unidades em atraso
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.77%_17.64%_64.06%_78.47%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:582">
+        Até 30 dias
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[34.77%_4.03%_64.06%_91.94%] leading-[normal] not-italic text-[#f59e0b] text-[10px] text-right whitespace-nowrap" data-node-id="14:583">
+        3 · R$ 2.746
+      </p>
+      <div className="absolute inset-[37.11%_4.03%_62.01%_78.47%]" data-node-id="14:584" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector32} />
+      </div>
+      <div className="absolute inset-[37.11%_9.86%_62.01%_78.47%]" data-node-id="14:585" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector33} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[40.43%_17.43%_58.4%_78.47%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:586">
+        31 a 60 dias
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[40.43%_4.03%_58.4%_92.01%] leading-[normal] not-italic text-[#dc2626] text-[10px] text-right whitespace-nowrap" data-node-id="14:587">
+        2 · R$ 1.965
+      </p>
+      <div className="absolute inset-[42.77%_4.03%_56.35%_78.47%]" data-node-id="14:588" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector32} />
+      </div>
+      <div className="absolute inset-[42.77%_13.75%_56.35%_78.47%]" data-node-id="14:589" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector34} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[46.09%_16.18%_52.73%_78.47%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:590">
+        Mais de 60 dias
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[46.09%_4.03%_52.73%_92.29%] leading-[normal] not-italic text-[#dc2626] text-[10px] text-right whitespace-nowrap" data-node-id="14:591">
+        1 · R$ 1.120
+      </p>
+      <div className="absolute inset-[48.44%_4.03%_50.68%_78.47%]" data-node-id="14:592" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector32} />
+      </div>
+      <div className="absolute inset-[48.44%_17.5%_50.68%_78.47%]" data-node-id="14:593" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector35} />
+      </div>
+      <div className="absolute inset-[50.78%_4.03%_47.07%_78.47%]" data-node-id="14:594" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector36} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[51.37%_8.89%_47.56%_83.33%] leading-[normal] not-italic text-[#dc2626] text-[9px] text-center whitespace-nowrap" data-node-id="14:595">
+        Total pendente · R$ 5.831
+      </p>
+      <div className="absolute inset-[56.84%_2.22%_12.7%_76.81%]" data-node-id="14:596" data-name="Vector">
+        <div className="absolute inset-[-0.16%_-0.17%]">
+          <img alt="" className="block max-w-none size-full" src={imgVector37} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[58.98%_11.04%_39.16%_78.47%] leading-[normal] not-italic text-[#0f172a] text-[16px] whitespace-nowrap" data-node-id="14:597">
+        Ações de cobrança
+      </p>
+      <div className="absolute inset-[63.28%_4.03%_30.66%_78.47%]" data-node-id="14:598" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector38} />
+      </div>
+      <div className="absolute inset-[65.21%_19.61%_33.49%_79.58%]" data-node-id="14:599" data-name="Group">
+        <div className="absolute inset-[-4.15%_-4.72%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup17} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[64.65%_11.04%_34.18%_81.67%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:602">
+        Lembrete automático
+      </p>
+      <p className="[word-break:break-word] absolute font-['Inter:Regular'] font-normal inset-[66.5%_10.14%_32.42%_81.67%] leading-[normal] not-italic text-[#64748b] text-[9px] whitespace-nowrap" data-node-id="14:603">
+        3 dias antes do vencimento
+      </p>
+      <div className="absolute inset-[70.7%_4.03%_23.24%_78.47%]" data-node-id="14:604" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector38} />
+      </div>
+      <div className="absolute inset-[72.71%_19.57%_26.02%_79.44%]" data-node-id="14:605" data-name="Group">
+        <div className="absolute inset-[-4.25%_-3.91%]">
+          <img alt="" className="block max-w-none size-full" src={imgGroup18} />
+        </div>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[72.07%_11.81%_26.76%_81.67%] leading-[normal] not-italic text-[#0f172a] text-[10px] whitespace-nowrap" data-node-id="14:609">
+        Notificar em atraso
+      </p>
+      <p className="[word-break:break-word] absolute bottom-1/4 font-['Inter:Regular'] font-normal leading-[normal] left-[81.67%] not-italic right-[9.38%] text-[#64748b] text-[9px] top-[73.93%] whitespace-nowrap" data-node-id="14:610">
+        E-mail e push para 6 unidades
+      </p>
+      <div className="absolute inset-[79.1%_4.03%_16.02%_78.47%]" data-node-id="14:611" data-name="Vector">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector39} />
+      </div>
+      <p className="[word-break:break-word] absolute font-['Inter:Bold'] font-bold inset-[80.96%_9.24%_17.58%_83.68%] leading-[normal] not-italic text-[12px] text-center text-white whitespace-nowrap" data-node-id="14:612">
+        Enviar cobranças
+      </p>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
